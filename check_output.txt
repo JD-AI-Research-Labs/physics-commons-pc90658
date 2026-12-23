@@ -1,0 +1,5 @@
+Degrees 1 to 20, upper bound in trillionths: 3931285290442
+Remaining degrees, upper bound in trillionths: 813367685385
+Expected angular energy < 949/200
+Logarithmic slack exceeds 1/10000
+PASS: xi_3(1,1) < 7/8 = 0.875
