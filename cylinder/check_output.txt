@@ -1,0 +1,5 @@
+Three-price inequality certified on 1900 intervals.
+Weighted finite Laplace sum, upper millionths: 163652
+Probability factor, upper millionths: 118376
+Target exp(-127/60), lower millionths: 120432
+PASS: xi_3(1,1) < 17/20.
